@@ -1,0 +1,83 @@
+/* Mechanical rental console palette and visualization surfaces. */
+:root { color: #303030; background: #f4f4f3; --nav: #44413f; --nav2: #615d58; --blue: rgb(234,84,27); --cyan: rgb(233,178,23); --green: #27754e; --line: #dededb; --muted: #6b6b67; }
+body { background: #f4f4f3; }
+.admin-sidebar { background: #56514c; }
+.nav-item:hover, .nav-item.router-link-active { background: rgb(234,84,27); color: #fff; }
+.primary-button:hover { background: #c84315; }
+.action-band, .upload-band { background: #fff5e9; border-color: #f1d5b1; }
+.metric svg, .lifecycle-result strong, .score, .text-link, .text-button, .icon-text-button { color: var(--blue); }
+.enterprise-header { border-left-color: var(--blue); }
+.rank { background: #55514d; }
+.rec-action { background: #fff8ef; }
+.probability-list i, .distribution i, .progress i { background: var(--blue); }
+.stage-inline b, .score-parts span { background: #f5eee8; }
+.badge { background: #fff0e7; color: #a83d16; }
+.login-page { background: #44413f; }
+.login-brand svg { color: var(--blue); }
+.page-number.active { background: var(--blue); border-color: var(--blue); }
+.check-option { padding: 7px 9px; }
+.toggle-list label { display: flex; align-items: center; gap: 7px; }
+.toggle-list input[type=checkbox] { appearance: none; width: 15px; height: 15px; margin: 0; border: 1px solid #aaa49d; border-radius: 3px; display: grid; place-content: center; }
+.toggle-list input[type=checkbox] { min-height: 15px; flex: 0 0 15px; padding: 0; }
+.toggle-list input[type=checkbox]::before { content: ""; width: 8px; height: 8px; transform: scale(0); background: var(--blue); clip-path: polygon(14% 44%,0 65%,45% 100%,100% 16%,80% 0,40% 62%); }
+.toggle-list input[type=checkbox]:checked::before { transform: scale(1); }
+
+.business-node-map { overflow-x: auto; border: 1px solid #ebe4dd; background: #fffdfb; border-radius: 6px; padding: 10px; }
+.business-node-map svg { display: block; min-width: 760px; width: 100%; height: auto; }
+.metro-guides line { stroke: #e6e0da; stroke-width: 1; stroke-dasharray: 3 5; }
+.metro-edges path { fill: none; stroke: #e9b217; stroke-linecap: round; stroke-linejoin: round; opacity: .78; }
+.metro-node circle { fill: #fff; stroke: #44413f; stroke-width: 2; }
+.metro-node .node-core { fill: #44413f; stroke: none; }
+.metro-node.suggested circle { stroke: rgb(234,84,27); }
+.metro-node.suggested .node-core { fill: rgb(234,84,27); }
+.metro-node.start circle { stroke: rgb(234,84,27); stroke-width: 2.5; }
+.metro-node.start .node-core { fill: rgb(233,178,23); }
+.metro-node text { font-size: 13px; fill: #35322f; }
+.metro-node .node-meta { font-size: 10px; fill: #77716b; }
+.flow-summary { font-size: 12px; color: var(--muted); white-space: nowrap; }
+
+.model-bundle { background: #fff; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; }
+.bundle-heading { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: #faf8f5; border-bottom: 1px solid var(--line); }
+.bundle-heading strong { font-size: 13px; }
+.bundle-heading span { font-size: 11px; color: var(--muted); }
+.model-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.model-card { padding: 17px; border-right: 1px solid var(--line); }
+.model-card[role="button"] { cursor: pointer; }
+.model-card[role="button"]:hover, .model-card[role="button"]:focus-visible { background: #fffaf4; outline: 2px solid rgba(234,84,27,.25); outline-offset: -2px; }
+.model-card:last-child { border-right: 0; }
+.model-card-heading, .model-card-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.model-card-heading span { font-size: 11px; color: var(--muted); }
+.model-card-heading h2 { margin: 4px 0 0; font-size: 14px; }
+.model-card-heading b, .active-model { font-size: 11px; color: #27754e; background: #eaf6ed; padding: 4px 7px; border-radius: 4px; white-space: nowrap; }
+.model-card-heading b.archived { color: #7a6857; background: #f2eee8; }
+.model-card-metrics, .metric-explanation-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin: 14px 0; }
+.model-card-metrics div, .metric-explanation { background: #f8f7f5; padding: 9px; border-radius: 4px; display: flex; flex-direction: column; gap: 4px; }
+.model-card-metrics span, .metric-explanation span { font-size: 10px; color: var(--muted); word-break: break-word; }
+.model-card-metrics strong, .metric-explanation strong { font-size: 14px; }
+.model-card-actions { justify-content: flex-end; }
+.active-model { display: inline-flex; align-items: center; gap: 4px; }
+.metric-explanation { min-height: 100px; }
+.metric-explanation small { font-size: 11px; line-height: 1.5; color: var(--muted); }
+.metric-help { display: inline-grid; place-items: center; width: 14px; height: 14px; border-radius: 50%; background: #e9b217; color: #4b3a00; font-style: normal; font-size: 10px; cursor: help; }
+.chart-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.metric-line-chart { margin: 0; border: 1px solid var(--line); border-radius: 5px; padding: 12px; }
+.metric-line-chart figcaption { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; }
+.metric-line-chart figcaption span { color: var(--muted); font-size: 11px; }
+.metric-line-chart svg { width: 100%; height: auto; }
+.chart-axis { stroke: #ddd8d2; stroke-width: 1; }
+.chart-line { fill: none; stroke: rgb(234,84,27); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.metric-line-chart circle { fill: #fff; stroke: rgb(234,84,27); stroke-width: 2; }
+.metric-line-chart text { font-size: 8px; fill: #6b655f; }
+.metric-line-chart g text:first-of-type { fill: #a33a13; }
+.model-detail { scroll-margin-top: 18px; }
+
+@media(max-width:1050px) {
+  .model-pair, .chart-grid { grid-template-columns: 1fr; }
+  .model-card { border-right: 0; border-bottom: 1px solid var(--line); }
+  .model-card:last-child { border-bottom: 0; }
+}
+@media(max-width:760px) {
+  .flow-summary { white-space: normal; }
+  .bundle-heading { align-items: flex-start; flex-direction: column; gap: 4px; }
+  .model-card-metrics, .metric-explanation-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

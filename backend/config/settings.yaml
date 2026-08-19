@@ -1,0 +1,14 @@
+app:
+  name: 机械设备租赁企业下一业务推荐 API
+  demo_date: "2026-08-19"
+  cors_origins:
+    - http://localhost:5173
+    - http://127.0.0.1:5173
+recommendation:
+  prediction_horizon_days: 90
+  top_n: 3
+  random_seed: 20260819
+  weights:
+    model_and_cohort: 0.65
+    trigger: 0.22
+    lifecycle_business: 0.13

@@ -1,0 +1,28 @@
+{
+  "name": "rm-nbb-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@dagrejs/dagre": "^1.1.8",
+    "@vitejs/plugin-vue": "latest",
+    "lucide-vue-next": "latest",
+    "pinia": "latest",
+    "vite": "latest",
+    "vue": "latest",
+    "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@vue/test-utils": "^2.4.11",
+    "jsdom": "^26.1.0",
+    "playwright": "^1.62.1",
+    "vitest": "^4.1.10"
+  }
+}
